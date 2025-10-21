@@ -116,26 +116,6 @@
 
 ---
 
-## ⚙️ 项目结构建议
-
-ai-money-lab/
-├── README.md
-├── assets/ # 图片、封面、logo
-├── 01_content_creation/ # 内容创作类项目
-├── 02_visual_creation/ # 视觉类项目
-├── 03_audio_video/ # 声音视频类项目
-├── 04_automation/ # 自动化副业
-├── 05_tools/ # 工具开发
-├── 06_education/ # 教学知识类
-├── 07_ecommerce/ # 电商副业
-├── 08_data_info/ # 数据信息类
-└── roadmap.md # 项目发展路线图
-
-yaml
-复制代码
-
----
-
 ## 🌟 如何参与
 1. 点 Star ⭐ 支持项目；
 2. Fork 一份开始实战；
